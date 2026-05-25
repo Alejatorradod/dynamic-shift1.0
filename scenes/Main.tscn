@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://di8reourpxxnf"]
+
+[ext_resource type="Script" uid="uid://iuk5ohvm84na" path="res://scripts/Main.gd" id="1_elqb8"]
+
+[node name="Main" type="Node2D" unique_id=747137159]
+script = ExtResource("1_elqb8")
+
+[node name="Minijuego" type="Node" parent="." unique_id=337611752]
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1519518956]

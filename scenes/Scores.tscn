@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dj5r4xcn18u14"]
+
+[ext_resource type="Script" path="res://scripts/Scores.gd" id="1"]
+
+[node name="Scores" type="Control"]
+script = ExtResource("1")

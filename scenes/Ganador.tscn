@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://fu170gvqfbe3"]
+
+[ext_resource type="Script" uid="uid://coyr3a3a13q8w" path="res://scripts/Ganador.gd" id="1"]
+
+[node name="Ganador" type="Control" unique_id=1132568468]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1")
